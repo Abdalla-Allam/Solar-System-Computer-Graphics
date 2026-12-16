@@ -56,7 +56,7 @@ def _get_quadric():
     return _quadric
 
 
-def draw_planet(x, y, z, radius, color, spin_angle, tilt=0.0):
+def draw_planet(x, y, z, radius, color, spin_angle:
 
     glPushMatrix()
 
