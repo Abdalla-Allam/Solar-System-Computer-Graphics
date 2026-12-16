@@ -5,20 +5,20 @@ from OpenGL.GLU import *
 from OpenGL.GLUT import *
 
 
-# ---------------------------------------------------------------------------
+
 # Planet data
 # orbit_radius / orbit_speed / spin_speed are the numbers I'm . Change them here only.
 # orbit_speed = degrees per unit of time_value, spin_speed = same idea.
-# ---------------------------------------------------------------------------
+
 PLANETS = [
-    {"name": "Mercury", "radius": 0.25, "orbit_radius": 3.0,
-     "orbit_speed": 47.0, "spin_speed": 30.0,  "color": (0.62, 0.60, 0.58)},
+    {"name": "Mercury", "radius": 0.25, "orbit_radius": 3,
+     "orbit_speed": 47, "spin_speed": 30,  "color": (0.62, 0.60, 0.58)},
     {"name": "Venus",   "radius": 0.45, "orbit_radius": 4.5,
-     "orbit_speed": 35.0, "spin_speed": -12.0, "color": (0.90, 0.72, 0.38)},  # spins backwards
+     "orbit_speed": 35, "spin_speed": -12, "color": (0.90, 0.72, 0.38)},  # spins backwards
     {"name": "Earth",   "radius": 0.50, "orbit_radius": 6.2,
-     "orbit_speed": 29.0, "spin_speed": 120.0, "color": (0.20, 0.45, 0.85)},
-    {"name": "Mars",    "radius": 0.35, "orbit_radius": 8.0,
-     "orbit_speed": 24.0, "spin_speed": 110.0, "color": (0.80, 0.33, 0.20)},
+     "orbit_speed": 29, "spin_speed": 120, "color": (0.20, 0.45, 0.85)},
+    {"name": "Mars",    "radius": 0.35, "orbit_radius": 8,
+     "orbit_speed": 24, "spin_speed": 110, "color": (0.80, 0.33, 0.20)},
 ]
 
 
@@ -41,7 +41,6 @@ def draw_planet(x, y, z, radius, color, spin_angle, tilt=0.0):
     glColor3f(*color)
     gluSphere(_get_quadric(), radius, 32, 32)
 
-    # small dark dot on the equator, otherwise a plain sphere looks like it isn't rotating
     glDisable(GL_LIGHTING)
     glColor3f(0.1, 0.1, 0.1)
     glPushMatrix()
